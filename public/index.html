@@ -1,0 +1,36 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Doc Agent v4</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>AI Doc Agent v4</h1>
+      <p>Sube documento, genera Excel y opcionalmente crea commit Git.</p>
+
+      <section class="card">
+        <h2>1) Analizar</h2>
+        <form id="analyze-form">
+          <input id="file" type="file" required />
+          <button type="submit">Analizar documento</button>
+        </form>
+        <pre id="analyze-result"></pre>
+      </section>
+
+      <section class="card">
+        <h2>2) Runs</h2>
+        <button id="refresh-runs" type="button">Refrescar runs</button>
+        <table>
+          <thead>
+            <tr><th>Run</th><th>Estado</th><th>Archivo</th><th>Excel</th><th>Git</th></tr>
+          </thead>
+          <tbody id="runs-body"></tbody>
+        </table>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
