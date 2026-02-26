@@ -45,7 +45,7 @@ export async function runPipeline(filePath: string): Promise<{
   fs.writeFileSync(storiesAbs, JSON.stringify(storyPack, null, 2));
   fs.writeFileSync(runAbs, JSON.stringify({ runId, input: filePath, metrics }, null, 2));
 
-  exportRunExcel({
+  await exportRunExcel({
     analysis,
     stories: storyPack,
     metrics,

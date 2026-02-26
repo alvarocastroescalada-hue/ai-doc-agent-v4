@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "ai-doc-agent-v4",
   "version": "1.0.0",
   "private": true,
@@ -9,12 +9,12 @@
   "dependencies": {
     "cors": "^2.8.5",
     "dotenv": "^17.3.1",
+    "exceljs": "^4.4.0",
     "express": "^5.1.0",
     "mammoth": "^1.11.0",
     "multer": "^2.0.2",
     "pdf-parse": "^1.1.1",
-    "uuid": "^13.0.0",
-    "xlsx": "^0.18.5"
+    "uuid": "^13.0.0"
   },
   "devDependencies": {
     "@types/cors": "^2.8.19",
